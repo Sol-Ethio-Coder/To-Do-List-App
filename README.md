@@ -1,2 +1,2 @@
 # To-Do-List-App
-This is my internship project five at Codveda Technologies.
+This is a simple to-do list app with full interactivity.
